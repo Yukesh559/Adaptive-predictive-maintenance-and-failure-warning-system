@@ -1,0 +1,249 @@
+engine,true_RUL,cycles_observed,predicted_RUL,risk_probability,anomaly_score,adaptive_risk_score,recommendation,service_within_cycles,trend,trend_points_per_cycle,anomaly_persistence
+1,22,230,47.9,0.182,0.616,46.4,Monitor Closely,33,Worsening,1.269,0.45
+2,39,153,76.7,0.018,0.265,22.7,Normal Operation,58,Worsening,0.953,0.0
+3,107,141,86.6,0.0,0.043,13.4,Normal Operation,65,Stable,0.077,0.0
+4,75,208,107.4,0.0,0.0,5.6,Normal Operation,81,Stable,0.032,0.0
+5,149,51,72.6,0.043,0.098,20.7,Normal Operation,54,Improving,-0.608,0.0
+6,78,146,116.3,0.0,0.036,3.7,Normal Operation,87,Stable,0.044,0.0
+7,94,54,100.7,0.003,0.029,8.6,Normal Operation,76,Stable,0.184,0.0
+8,14,248,12.1,0.976,0.729,88.5,Schedule Maintenance Now,0,Worsening,1.095,1.0
+9,99,284,80.4,0.0,0.183,18.8,Normal Operation,60,Worsening,0.336,0.0
+10,162,23,119.4,0.0,0.049,3.0,Normal Operation,90,Stable,0.006,0.0
+11,143,82,122.8,0.0,0.106,3.4,Normal Operation,92,Stable,-0.027,0.0
+12,7,270,7.4,0.989,0.91,95.0,Schedule Maintenance Now,0,Worsening,1.692,1.0
+13,71,227,58.2,0.01,0.528,34.9,Normal Operation,43,Worsening,0.397,0.05
+14,105,102,113.8,0.001,0.0,3.6,Normal Operation,85,Stable,-0.022,0.0
+15,12,168,25.7,0.884,0.946,86.4,Schedule Maintenance Now,11,Worsening,1.925,1.0
+16,160,240,118.8,0.0,0.0,2.0,Normal Operation,89,Stable,-0.021,0.0
+17,162,334,109.3,0.001,0.107,7.7,Normal Operation,82,Stable,0.135,0.0
+18,104,247,93.5,0.0,0.176,14.5,Normal Operation,70,Stable,0.142,0.0
+19,194,24,123.5,0.0,0.0,0.5,Normal Operation,93,Stable,0.0,0.0
+20,82,115,102.0,0.004,0.237,13.4,Normal Operation,77,Worsening,0.498,0.0
+21,91,202,115.9,0.0,0.141,6.4,Normal Operation,87,Stable,0.295,0.0
+22,11,158,10.5,0.987,0.838,92.1,Schedule Maintenance Now,0,Worsening,2.721,0.85
+23,26,162,49.1,0.023,0.419,35.6,Normal Operation,34,Worsening,0.82,0.05
+24,142,174,102.5,0.0,0.0,7.2,Normal Operation,77,Stable,0.082,0.0
+25,39,486,28.0,0.277,0.585,55.3,Monitor Closely,13,Worsening,0.848,1.0
+26,92,90,109.0,0.001,0.0,5.2,Normal Operation,82,Worsening,0.362,0.0
+27,76,144,81.6,0.01,0.092,16.6,Normal Operation,61,Worsening,0.414,0.0
+28,124,20,118.3,0.0,0.0,2.2,Normal Operation,89,Stable,0.006,0.0
+29,64,216,102.3,0.0,0.002,7.3,Normal Operation,77,Worsening,0.486,0.0
+30,118,229,119.8,0.0,0.0,1.7,Normal Operation,90,Stable,0.076,0.0
+31,6,134,13.0,0.973,0.509,82.6,Schedule Maintenance Now,0,Worsening,2.437,0.3
+32,22,260,35.0,0.459,0.339,53.3,Monitor Closely,20,Worsening,1.061,0.35
+33,147,107,124.1,0.0,0.0,0.3,Normal Operation,93,Stable,-0.062,0.0
+34,126,361,97.8,0.0,0.107,11.4,Normal Operation,73,Stable,-0.008,0.0
+35,36,278,28.3,0.383,0.616,59.7,Monitor Closely,13,Worsening,2.06,0.7
+36,73,159,96.4,0.001,0.365,18.3,Normal Operation,72,Worsening,0.472,0.0
+37,89,345,55.8,0.028,0.4,33.1,Normal Operation,41,Worsening,0.543,0.0
+38,11,125,25.8,0.946,0.712,82.7,Schedule Maintenance Now,11,Worsening,3.318,0.7
+39,151,214,89.0,0.003,0.286,18.8,Normal Operation,67,Worsening,0.412,0.0
+40,10,266,18.7,0.838,1.0,88.4,Schedule Maintenance Now,4,Worsening,1.733,1.0
+41,97,414,88.1,0.0,0.084,13.9,Normal Operation,66,Worsening,0.451,0.0
+42,30,200,16.7,0.934,0.659,83.8,Schedule Maintenance Now,2,Worsening,1.361,0.1
+43,42,120,116.7,0.0,0.0,2.7,Normal Operation,88,Stable,0.261,0.0
+44,60,406,31.8,0.38,0.915,66.0,Monitor Closely,17,Worsening,1.138,1.0
+45,85,78,97.1,0.0,0.163,13.0,Normal Operation,73,Worsening,0.4,0.0
+46,134,37,109.3,0.001,0.019,5.5,Normal Operation,82,Stable,-0.19,0.0
+47,34,224,37.5,0.387,0.602,56.6,Monitor Closely,22,Worsening,0.927,0.6
+48,45,214,71.1,0.001,0.294,24.6,Normal Operation,53,Worsening,0.858,0.0
+49,24,273,35.6,0.407,0.792,62.6,Monitor Closely,21,Worsening,1.513,1.0
+50,86,206,103.7,0.0,0.071,8.6,Normal Operation,78,Stable,0.225,0.0
+51,119,137,122.1,0.0,0.161,5.0,Normal Operation,92,Stable,-0.017,0.0
+52,151,58,124.9,0.0,0.313,7.8,Normal Operation,94,Stable,-0.129,0.5
+53,142,67,120.0,0.0,0.084,3.7,Normal Operation,90,Stable,-0.048,0.0
+54,176,81,94.1,0.005,0.174,14.4,Normal Operation,71,Stable,0.075,0.0
+55,157,103,118.7,0.0,0.007,2.2,Normal Operation,89,Stable,0.073,0.0
+56,67,180,104.2,0.0,0.044,7.8,Normal Operation,78,Stable,0.176,0.0
+57,97,121,122.2,0.0,0.0,0.9,Normal Operation,92,Stable,0.054,0.0
+58,8,185,4.8,0.992,0.718,91.1,Schedule Maintenance Now,0,Worsening,2.501,0.7
+59,154,37,116.3,0.0,0.012,3.1,Normal Operation,87,Stable,0.043,0.0
+60,139,135,111.1,0.0,0.117,7.4,Normal Operation,83,Worsening,0.5,0.0
+61,51,396,30.0,0.73,0.752,74.7,Schedule Maintenance Now,15,Worsening,1.177,1.0
+62,33,240,40.5,0.192,0.697,51.2,Monitor Closely,25,Worsening,1.121,0.5
+63,184,158,121.6,0.0,0.0,1.1,Normal Operation,91,Stable,0.024,0.0
+64,46,251,75.7,0.002,0.567,30.0,Normal Operation,57,Worsening,0.619,0.95
+65,12,186,21.9,0.824,0.917,84.8,Schedule Maintenance Now,7,Worsening,2.102,0.8
+66,133,97,101.7,0.003,0.015,7.9,Normal Operation,76,Stable,0.022,0.0
+67,46,150,37.2,0.648,0.35,59.5,Monitor Closely,22,Worsening,0.345,0.1
+68,46,241,39.7,0.016,0.265,34.5,Normal Operation,25,Worsening,0.588,0.1
+69,12,162,14.6,0.97,0.843,90.4,Schedule Maintenance Now,0,Worsening,2.295,0.8
+70,33,190,38.3,0.277,0.734,55.8,Monitor Closely,23,Worsening,1.048,0.85
+71,15,292,22.6,0.906,0.914,87.3,Schedule Maintenance Now,8,Worsening,1.947,1.0
+72,176,118,122.6,0.0,0.0,0.8,Normal Operation,92,Stable,0.002,0.0
+73,23,149,42.7,0.062,0.533,41.8,Monitor Closely,28,Worsening,0.819,0.45
+74,89,223,115.0,0.0,0.172,7.5,Normal Operation,86,Stable,0.088,0.0
+75,124,203,121.6,0.0,0.023,1.6,Normal Operation,91,Stable,0.024,0.0
+76,163,48,124.7,0.0,0.0,0.1,Normal Operation,94,Stable,0.003,0.0
+77,25,108,66.4,0.042,0.365,29.4,Normal Operation,50,Worsening,0.787,0.0
+78,74,106,105.3,0.001,0.224,11.9,Normal Operation,79,Stable,0.116,0.0
+79,78,184,106.3,0.0,0.161,10.0,Normal Operation,80,Worsening,0.357,0.0
+80,114,112,104.8,0.0,0.096,8.9,Normal Operation,79,Worsening,0.349,0.0
+81,96,60,113.6,0.0,0.0,3.7,Normal Operation,85,Stable,-0.082,0.0
+82,10,146,29.4,0.629,0.377,62.0,Monitor Closely,14,Worsening,2.79,0.2
+83,172,274,111.4,0.0,0.0,4.3,Normal Operation,84,Stable,0.118,0.0
+84,166,88,121.2,0.0,0.063,2.8,Normal Operation,91,Stable,0.103,0.0
+85,115,174,113.1,0.0,0.0,3.8,Normal Operation,85,Stable,0.13,0.0
+86,70,254,54.3,0.036,0.726,42.0,Monitor Closely,39,Stable,0.156,0.75
+87,94,167,110.0,0.0,0.0,4.8,Normal Operation,82,Stable,0.004,0.0
+88,56,140,109.9,0.001,0.0,4.9,Normal Operation,82,Stable,0.272,0.0
+89,86,285,64.8,0.049,0.401,31.0,Normal Operation,49,Worsening,0.643,0.1
+90,96,118,72.4,0.022,0.189,22.4,Normal Operation,54,Worsening,0.618,0.0
+91,50,144,55.2,0.003,0.411,32.7,Normal Operation,40,Worsening,0.569,0.15
+92,73,116,117.7,0.0,0.109,5.1,Normal Operation,88,Stable,0.246,0.0
+93,154,200,116.4,0.0,0.0,2.8,Normal Operation,87,Stable,0.106,0.0
+94,129,105,123.7,0.0,0.02,0.9,Normal Operation,93,Stable,0.021,0.0
+95,171,110,109.7,0.001,0.0,4.9,Normal Operation,82,Stable,-0.118,0.0
+96,71,123,89.7,0.001,0.187,16.0,Normal Operation,67,Stable,0.176,0.0
+97,105,51,94.2,0.002,0.0,9.9,Normal Operation,71,Stable,0.152,0.0
+98,113,82,120.3,0.0,0.0,1.5,Normal Operation,90,Stable,0.01,0.0
+99,37,237,45.1,0.037,0.527,40.0,Monitor Closely,30,Worsening,0.546,0.25
+100,7,196,12.6,0.984,0.992,95.2,Schedule Maintenance Now,0,Worsening,2.947,1.0
+101,13,166,10.9,0.994,0.788,91.0,Schedule Maintenance Now,0,Worsening,1.331,0.9
+102,22,443,16.3,0.97,0.871,90.5,Schedule Maintenance Now,1,Worsening,0.906,1.0
+103,9,145,12.6,0.978,0.623,85.8,Schedule Maintenance Now,0,Worsening,2.619,0.25
+104,120,65,123.5,0.0,0.159,4.5,Normal Operation,93,Stable,0.094,0.1
+105,100,351,68.6,0.015,0.431,29.4,Normal Operation,51,Worsening,0.306,0.15
+106,107,148,54.4,0.046,0.366,33.4,Normal Operation,39,Stable,-0.02,0.0
+107,41,121,75.0,0.022,0.231,22.6,Normal Operation,56,Worsening,0.385,0.0
+108,153,145,119.1,0.0,0.0,1.9,Normal Operation,89,Stable,0.071,0.0
+109,126,66,121.2,0.0,0.0,1.2,Normal Operation,91,Stable,-0.027,0.0
+110,59,348,48.9,0.004,0.514,37.3,Normal Operation,34,Worsening,0.566,0.1
+111,18,342,22.7,0.875,0.886,85.5,Schedule Maintenance Now,8,Worsening,2.295,1.0
+112,66,88,87.1,0.003,0.005,12.4,Normal Operation,65,Stable,0.0,0.0
+113,13,132,20.2,0.93,0.653,82.4,Schedule Maintenance Now,5,Worsening,1.966,0.45
+114,14,218,22.8,0.761,0.935,82.7,Schedule Maintenance Now,8,Worsening,1.662,1.0
+115,139,82,116.4,0.0,0.0,2.8,Normal Operation,87,Stable,-0.015,0.0
+116,13,161,18.8,0.88,0.409,75.0,Schedule Maintenance Now,4,Worsening,2.64,0.55
+117,75,97,115.3,0.0,0.0,3.1,Normal Operation,86,Stable,0.069,0.0
+118,8,178,12.8,0.931,1.0,93.5,Schedule Maintenance Now,0,Worsening,2.637,1.0
+119,109,228,86.5,0.005,0.402,22.5,Normal Operation,65,Worsening,0.459,0.05
+120,137,170,101.1,0.001,0.0,7.7,Normal Operation,76,Stable,-0.001,0.0
+121,41,194,43.1,0.098,0.6,44.6,Monitor Closely,28,Worsening,1.53,0.4
+122,192,117,124.1,0.0,0.0,0.3,Normal Operation,93,Stable,0.258,0.05
+123,23,236,31.7,0.406,0.729,62.3,Monitor Closely,17,Worsening,1.366,0.8
+124,86,230,58.2,0.003,0.209,26.7,Normal Operation,43,Worsening,0.864,0.0
+125,184,21,119.4,0.0,0.119,4.8,Normal Operation,90,Stable,0.193,0.0
+126,15,220,14.1,0.906,0.777,86.6,Schedule Maintenance Now,0,Worsening,1.397,0.85
+127,195,98,122.3,0.0,0.022,1.4,Normal Operation,92,Stable,-0.065,0.0
+128,126,139,120.2,0.0,0.063,3.1,Normal Operation,90,Stable,-0.099,0.0
+129,120,315,102.7,0.0,0.0,7.1,Normal Operation,77,Stable,0.211,0.0
+130,165,107,114.9,0.0,0.044,4.3,Normal Operation,86,Stable,0.106,0.0
+131,101,193,107.0,0.002,0.148,9.5,Normal Operation,80,Worsening,0.359,0.0
+132,116,115,105.0,0.001,0.0,6.4,Normal Operation,79,Stable,0.124,0.0
+133,126,74,125.0,0.0,0.0,0.0,Normal Operation,94,Stable,-0.055,0.0
+134,36,266,53.7,0.05,0.694,41.9,Monitor Closely,39,Worsening,1.133,0.85
+135,7,435,9.6,0.982,0.976,95.7,Schedule Maintenance Now,0,Worsening,0.474,1.0
+136,122,56,105.4,0.002,0.113,9.2,Normal Operation,79,Stable,0.138,0.0
+137,159,291,103.4,0.004,0.29,14.3,Normal Operation,78,Stable,0.173,0.0
+138,88,239,71.8,0.0,0.161,21.1,Normal Operation,54,Worsening,0.351,0.0
+139,173,88,115.7,0.0,0.0,3.0,Normal Operation,87,Stable,-0.048,0.0
+140,146,160,92.0,0.002,0.174,15.0,Normal Operation,69,Stable,0.142,0.0
+141,130,19,122.8,0.0,0.0,0.7,Normal Operation,92,Stable,-0.068,0.0
+142,108,69,120.9,0.0,0.0,1.3,Normal Operation,91,Stable,-0.027,0.0
+143,53,327,45.6,0.131,0.6,45.0,Monitor Closely,31,Worsening,0.555,0.8
+144,162,34,117.0,0.001,0.0,2.6,Normal Operation,88,Stable,-0.115,0.0
+145,59,102,86.4,0.009,0.133,16.0,Normal Operation,65,Stable,0.267,0.0
+146,100,84,112.4,0.0,0.024,4.6,Normal Operation,84,Stable,0.05,0.0
+147,56,116,65.5,0.001,0.278,26.0,Normal Operation,49,Stable,0.277,0.0
+148,145,126,121.8,0.0,0.0,1.0,Normal Operation,91,Stable,0.163,0.0
+149,76,320,76.9,0.0,0.245,21.5,Normal Operation,58,Worsening,0.791,0.0
+150,57,202,41.1,0.094,0.434,41.0,Monitor Closely,26,Worsening,0.315,0.0
+151,31,285,28.2,0.761,0.913,80.4,Schedule Maintenance Now,13,Worsening,1.173,1.0
+152,88,195,104.1,0.0,0.066,8.3,Normal Operation,78,Worsening,0.43,0.05
+153,173,130,117.0,0.0,0.015,2.9,Normal Operation,88,Stable,0.228,0.0
+154,34,122,31.4,0.571,0.46,61.5,Monitor Closely,16,Worsening,0.568,0.05
+155,7,161,15.4,0.851,0.71,82.6,Schedule Maintenance Now,0,Worsening,2.05,0.7
+156,133,28,118.7,0.0,0.005,2.1,Normal Operation,89,Stable,0.063,0.0
+157,172,138,121.0,0.0,0.071,3.1,Normal Operation,91,Stable,-0.09,0.0
+158,6,171,5.8,0.983,0.584,87.1,Schedule Maintenance Now,0,Worsening,1.902,0.5
+159,22,160,11.9,0.9,0.715,85.6,Schedule Maintenance Now,0,Worsening,1.932,0.65
+160,83,122,112.0,0.0,0.0,4.2,Normal Operation,84,Stable,0.023,0.0
+161,82,257,103.0,0.0,0.0,7.1,Normal Operation,77,Worsening,0.364,0.0
+162,84,99,78.2,0.008,0.239,21.2,Normal Operation,59,Stable,0.046,0.0
+163,95,122,115.4,0.0,0.091,5.4,Normal Operation,87,Stable,0.186,0.0
+164,174,29,121.2,0.0,0.0,1.2,Normal Operation,91,Stable,-0.034,0.0
+165,111,178,117.2,0.0,0.0,2.5,Normal Operation,88,Stable,0.122,0.0
+166,72,63,119.8,0.0,0.0,1.7,Normal Operation,90,Stable,-0.012,0.0
+167,109,99,118.6,0.0,0.029,2.8,Normal Operation,89,Stable,0.014,0.0
+168,87,74,114.4,0.002,0.124,6.6,Normal Operation,86,Stable,-0.068,0.0
+169,179,34,118.2,0.0,0.0,2.2,Normal Operation,89,Stable,0.1,0.0
+170,158,48,122.4,0.0,0.0,0.8,Normal Operation,92,Stable,0.027,0.0
+171,126,355,66.7,0.002,0.313,26.5,Normal Operation,50,Stable,0.197,0.0
+172,12,132,37.9,0.623,0.496,62.1,Monitor Closely,23,Worsening,1.302,0.1
+173,8,151,6.3,0.997,0.711,90.6,Schedule Maintenance Now,0,Worsening,2.291,0.75
+174,10,135,2.0,0.997,0.663,90.8,Schedule Maintenance Now,0,Worsening,2.69,0.45
+175,123,116,85.3,0.006,0.155,16.8,Normal Operation,64,Stable,0.033,0.0
+176,103,185,84.7,0.0,0.188,17.6,Normal Operation,64,Stable,0.184,0.0
+177,12,146,28.7,0.632,0.327,61.1,Monitor Closely,14,Worsening,1.491,0.05
+178,106,279,104.9,0.0,0.055,7.8,Normal Operation,79,Stable,0.13,0.0
+179,12,262,16.3,0.915,0.98,91.3,Schedule Maintenance Now,1,Worsening,1.439,1.0
+180,32,367,25.4,0.839,0.953,85.1,Schedule Maintenance Now,10,Worsening,1.206,1.0
+181,37,199,20.4,0.875,0.731,82.4,Schedule Maintenance Now,5,Worsening,1.847,0.95
+182,116,98,120.8,0.0,0.0,1.4,Normal Operation,91,Stable,0.035,0.0
+183,15,125,5.3,0.995,0.787,92.8,Schedule Maintenance Now,0,Worsening,0.805,1.0
+184,10,154,6.7,0.991,0.703,90.1,Schedule Maintenance Now,0,Worsening,3.141,0.55
+185,46,203,62.1,0.026,0.269,27.8,Normal Operation,47,Worsening,0.643,0.0
+186,142,47,117.8,0.0,0.0,2.3,Normal Operation,88,Stable,0.109,0.0
+187,24,121,45.2,0.374,0.308,46.3,Monitor Closely,30,Worsening,1.066,0.0
+188,135,157,115.3,0.0,0.0,3.1,Normal Operation,86,Stable,-0.133,0.0
+189,56,107,108.5,0.001,0.164,9.4,Normal Operation,81,Worsening,0.462,0.0
+190,43,200,62.4,0.005,0.27,26.9,Normal Operation,47,Worsening,0.607,0.0
+191,178,71,121.3,0.0,0.0,1.2,Normal Operation,91,Stable,0.082,0.0
+192,71,203,71.6,0.004,0.517,30.2,Normal Operation,54,Stable,0.15,0.05
+193,104,263,78.3,0.0,0.175,19.3,Normal Operation,59,Stable,0.268,0.0
+194,15,214,23.9,0.826,0.954,85.1,Schedule Maintenance Now,9,Worsening,2.341,1.0
+195,166,186,117.7,0.0,0.147,6.0,Normal Operation,88,Stable,-0.108,0.0
+196,89,70,110.8,0.0,0.053,5.9,Normal Operation,83,Stable,0.062,0.0
+197,36,196,48.5,0.013,0.411,35.2,Normal Operation,34,Worsening,0.753,0.25
+198,11,115,12.1,0.981,0.675,87.3,Schedule Maintenance Now,0,Worsening,2.353,0.4
+199,92,177,50.5,0.086,0.355,35.7,Normal Operation,36,Stable,-0.058,0.0
+200,96,115,107.5,0.002,0.049,6.9,Normal Operation,81,Stable,0.088,0.0
+201,59,139,99.9,0.001,0.016,8.5,Normal Operation,75,Stable,0.26,0.0
+202,13,222,14.3,0.985,0.798,89.9,Schedule Maintenance Now,0,Worsening,0.752,1.0
+203,167,87,124.7,0.0,0.192,4.9,Normal Operation,94,Stable,-0.072,0.0
+204,151,19,93.4,0.004,0.05,11.5,Normal Operation,70,Stable,-0.029,0.0
+205,154,95,82.4,0.009,0.155,17.8,Normal Operation,62,Stable,0.228,0.0
+206,109,291,98.7,0.0,0.087,10.6,Normal Operation,74,Stable,0.287,0.0
+207,116,179,115.8,0.001,0.243,9.0,Normal Operation,87,Stable,0.009,0.0
+208,91,180,113.1,0.0,0.044,4.9,Normal Operation,85,Stable,0.23,0.0
+209,11,171,19.9,0.951,0.524,80.0,Schedule Maintenance Now,5,Worsening,1.099,0.4
+210,88,135,111.6,0.001,0.005,4.4,Normal Operation,84,Stable,0.11,0.0
+211,108,206,120.4,0.0,0.003,1.6,Normal Operation,90,Stable,0.083,0.05
+212,76,261,77.9,0.0,0.214,20.4,Normal Operation,58,Worsening,0.552,0.0
+213,14,288,20.6,0.925,0.975,90.2,Schedule Maintenance Now,6,Worsening,1.857,1.0
+214,89,102,99.4,0.002,0.003,8.3,Normal Operation,75,Worsening,0.334,0.0
+215,145,72,118.8,0.0,0.0,2.0,Normal Operation,89,Stable,0.03,0.0
+216,17,264,13.3,0.982,0.703,87.7,Schedule Maintenance Now,0,Worsening,2.075,0.5
+217,66,141,92.8,0.027,0.342,19.8,Normal Operation,70,Worsening,0.505,0.0
+218,154,63,118.2,0.0,0.0,2.2,Normal Operation,89,Stable,-0.004,0.0
+219,41,110,43.9,0.488,0.303,50.6,Monitor Closely,29,Worsening,0.813,0.05
+220,182,65,116.4,0.0,0.095,5.1,Normal Operation,87,Stable,0.04,0.0
+221,73,176,81.8,0.0,0.135,17.2,Normal Operation,61,Worsening,0.551,0.0
+222,39,178,58.5,0.006,0.419,32.0,Normal Operation,43,Worsening,0.733,0.0
+223,58,305,51.5,0.058,0.558,39.5,Normal Operation,36,Worsening,0.83,0.25
+224,14,152,15.8,0.934,0.537,81.1,Schedule Maintenance Now,1,Worsening,2.312,0.4
+225,145,39,112.6,0.001,0.0,4.0,Normal Operation,84,Stable,-0.047,0.0
+226,88,59,105.0,0.002,0.0,6.4,Normal Operation,79,Stable,0.161,0.0
+227,162,62,124.0,0.0,0.0,0.3,Normal Operation,93,Stable,-0.017,0.0
+228,189,126,124.4,0.0,0.035,1.1,Normal Operation,93,Stable,0.102,0.0
+229,120,20,122.5,0.0,0.0,0.8,Normal Operation,92,Stable,0.048,0.0
+230,98,157,115.8,0.0,0.085,5.1,Normal Operation,87,Stable,0.131,0.0
+231,33,230,39.3,0.172,0.675,50.3,Monitor Closely,24,Worsening,1.169,0.8
+232,184,370,120.5,0.0,0.0,1.4,Normal Operation,90,Stable,-0.095,0.0
+233,110,111,105.6,0.001,0.037,7.2,Normal Operation,79,Stable,0.037,0.0
+234,68,179,49.3,0.362,0.311,44.7,Monitor Closely,34,Worsening,0.604,0.0
+235,24,362,24.3,0.732,0.71,75.6,Schedule Maintenance Now,9,Worsening,1.507,1.0
+236,75,176,109.2,0.0,0.187,9.7,Normal Operation,82,Stable,0.243,0.0
+237,18,221,18.1,0.731,0.626,75.4,Schedule Maintenance Now,3,Worsening,1.619,0.4
+238,16,177,22.1,0.655,0.624,71.5,Schedule Maintenance Now,7,Worsening,2.222,0.7
+239,166,28,119.5,0.0,0.0,1.8,Normal Operation,90,Stable,-0.029,0.0
+240,98,204,39.3,0.279,0.844,58.3,Monitor Closely,24,Worsening,1.102,1.0
+241,176,42,117.7,0.0,0.0,2.4,Normal Operation,88,Stable,-0.057,0.0
+242,81,112,107.6,0.001,0.0,5.6,Normal Operation,81,Stable,0.079,0.0
+243,118,199,122.4,0.0,0.0,0.8,Normal Operation,92,Stable,-0.009,0.0
+244,35,184,37.1,0.107,0.648,48.1,Monitor Closely,22,Worsening,0.708,0.35
+245,131,63,124.4,0.0,0.098,2.6,Normal Operation,93,Stable,0.046,0.0
+246,194,29,124.5,0.0,0.0,0.2,Normal Operation,93,Stable,0.038,0.0
+247,112,94,80.1,0.014,0.129,18.1,Normal Operation,60,Stable,0.137,0.0
+248,26,281,25.9,0.522,0.687,67.1,Monitor Closely,11,Worsening,0.574,0.9

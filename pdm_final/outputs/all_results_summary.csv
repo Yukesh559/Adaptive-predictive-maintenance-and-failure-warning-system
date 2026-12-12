@@ -1,0 +1,5 @@
+subset,n_train_engines,n_test_engines,n_features,rul_model,rul_mae,rul_rmse,nasa_score,mae_near_failure,mae_healthy,n_near_failure,risk_precision,risk_recall,risk_f1,mean_adaptive_risk_score,engines_maintenance_now,engines_monitor,engines_normal
+FD001,100,100,15,XGBoost,13.04,17.86,844.0,10.21,13.99,25,0.95,0.72,0.82,29.3,16,11,73
+FD002,260,259,17,XGBoost,20.56,29.6,14097.5,6.86,24.68,60,0.93,0.95,0.94,31.6,55,21,183
+FD003,100,100,16,XGBoost,16.19,21.39,1896.4,7.69,18.32,20,0.94,0.75,0.83,27.6,15,10,75
+FD004,249,248,17,XGBoost,22.78,30.05,8059.7,8.32,26.61,52,0.86,0.85,0.85,29.0,45,29,174

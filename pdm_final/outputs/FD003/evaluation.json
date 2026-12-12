@@ -1,0 +1,129 @@
+{
+  "subset": "FD003",
+  "n_train_engines": 100,
+  "n_test_engines": 100,
+  "n_features": 16,
+  "rul_model": "XGBoost",
+  "rul_mae": 16.19,
+  "rul_rmse": 21.39,
+  "nasa_score": 1896.4,
+  "mae_near_failure": 7.69,
+  "mae_healthy": 18.32,
+  "n_near_failure": 20,
+  "risk_precision": 0.94,
+  "risk_recall": 0.75,
+  "risk_f1": 0.83,
+  "mean_adaptive_risk_score": 27.6,
+  "engines_maintenance_now": 15,
+  "engines_monitor": 10,
+  "engines_normal": 75,
+  "classifier": {
+    "precision": 0.94,
+    "recall": 0.75,
+    "f1": 0.83,
+    "tn": 79,
+    "fp": 1,
+    "fn": 5,
+    "tp": 15
+  },
+  "baselines": [
+    {
+      "method": "Fixed 3-sigma alarm on sensor_11",
+      "precision": 0.84,
+      "recall": 0.8,
+      "f1": 0.82,
+      "tn": 77,
+      "fp": 3,
+      "fn": 4,
+      "tp": 16
+    },
+    {
+      "method": "RUL-only (predicted RUL < 30)",
+      "precision": 0.93,
+      "recall": 0.7,
+      "f1": 0.8,
+      "tn": 79,
+      "fp": 1,
+      "fn": 6,
+      "tp": 14
+    },
+    {
+      "method": "Risk classifier alone (p >= 0.5)",
+      "precision": 0.94,
+      "recall": 0.75,
+      "f1": 0.83,
+      "tn": 79,
+      "fp": 1,
+      "fn": 5,
+      "tp": 15
+    },
+    {
+      "method": "Adaptive score >= 40 (Monitor or worse)",
+      "precision": 0.76,
+      "recall": 0.95,
+      "f1": 0.84,
+      "tn": 74,
+      "fp": 6,
+      "fn": 1,
+      "tp": 19
+    },
+    {
+      "method": "Adaptive score >= 70 (Maintenance now)",
+      "precision": 0.93,
+      "recall": 0.7,
+      "f1": 0.8,
+      "tn": 79,
+      "fp": 1,
+      "fn": 6,
+      "tp": 14
+    }
+  ],
+  "signals": [
+    {
+      "signal": "RUL signal alone",
+      "roc_auc": 0.983
+    },
+    {
+      "signal": "Risk probability alone",
+      "roc_auc": 0.989
+    },
+    {
+      "signal": "Anomaly score alone",
+      "roc_auc": 0.973
+    },
+    {
+      "signal": "Fused score (0.40 / 0.35 / 0.25)",
+      "roc_auc": 0.984
+    },
+    {
+      "signal": "Fused score (equal weights)",
+      "roc_auc": 0.984
+    }
+  ],
+  "model_comparison": [
+    {
+      "model": "Naive (always predict the mean)",
+      "mae": 38.0,
+      "rmse": 45.07,
+      "nasa_score": 57949.6
+    },
+    {
+      "model": "Linear Regression",
+      "mae": 18.0,
+      "rmse": 22.29,
+      "nasa_score": 1561.4
+    },
+    {
+      "model": "Random Forest",
+      "mae": 16.46,
+      "rmse": 21.28,
+      "nasa_score": 1757.2
+    },
+    {
+      "model": "XGBoost (used in system)",
+      "mae": 16.19,
+      "rmse": 21.39,
+      "nasa_score": 1896.4
+    }
+  ]
+}
